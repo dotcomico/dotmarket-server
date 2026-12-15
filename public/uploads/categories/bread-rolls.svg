@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<ellipse cx="64" cy="112" rx="46" ry="6" fill="#000" opacity="0.08"/>
+<g transform="translate(62 58) scale(1.15)">
+<path d="M-34 8C-36 -16 -20 -24 0 -24C20 -24 36 -16 34 8C34 14 30 16 26 16H-26C-30 16 -34 14 -34 8Z" fill="#E0A458"/>
+<path d="M-34 5C-30 10 30 10 34 5C34 14 30 16 26 16H-26C-30 16 -34 14 -34 5Z" fill="#C98A3E"/>
+<path d="M-20 -14L-14 -2M-5 -19L1 -5M10 -17L16 -5" stroke="#F5D3A0" stroke-width="3" fill="none" stroke-linecap="round"/>
+<ellipse cx="-16" cy="-17" rx="8" ry="2.5" transform="rotate(-15 -16 -17)" fill="#fff" opacity="0.4"/>
+</g>
+<g transform="translate(40 94) rotate(-6) scale(1.15)">
+<path d="M-18 6C-20 -8 -10 -16 0 -16C10 -16 20 -8 18 6C18 10 14 12 10 12H-10C-14 12 -18 10 -18 6Z" fill="#D4924A"/>
+<path d="M-18 4C-12 8 12 8 18 4C18 10 14 12 10 12H-10C-14 12 -18 10 -18 4Z" fill="#B8732E"/>
+<g fill="#FFF3DC"><ellipse cx="-7" cy="-8" rx="1.2" ry="2" transform="rotate(-30 -7 -8)"/><ellipse cx="2" cy="-11" rx="1.2" ry="2"/><ellipse cx="9" cy="-6" rx="1.2" ry="2" transform="rotate(30 9 -6)"/><ellipse cx="-2" cy="-3" rx="1.2" ry="2" transform="rotate(20 -2 -3)"/><ellipse cx="-11" cy="-1" rx="1.2" ry="2"/><ellipse cx="7" cy="1" rx="1.2" ry="2" transform="rotate(-20 7 1)"/></g>
+<ellipse cx="-8" cy="-11" rx="4" ry="2" transform="rotate(-25 -8 -11)" fill="#fff" opacity="0.4"/>
+</g>
+<g transform="translate(86 94) rotate(6) scale(1.15)">
+<path d="M-18 6C-20 -8 -10 -16 0 -16C10 -16 20 -8 18 6C18 10 14 12 10 12H-10C-14 12 -18 10 -18 6Z" fill="#D4924A"/>
+<path d="M-18 4C-12 8 12 8 18 4C18 10 14 12 10 12H-10C-14 12 -18 10 -18 4Z" fill="#B8732E"/>
+<g fill="#FFF3DC"><ellipse cx="-7" cy="-8" rx="1.2" ry="2" transform="rotate(-30 -7 -8)"/><ellipse cx="2" cy="-11" rx="1.2" ry="2"/><ellipse cx="9" cy="-6" rx="1.2" ry="2" transform="rotate(30 9 -6)"/><ellipse cx="-2" cy="-3" rx="1.2" ry="2" transform="rotate(20 -2 -3)"/><ellipse cx="-11" cy="-1" rx="1.2" ry="2"/><ellipse cx="7" cy="1" rx="1.2" ry="2" transform="rotate(-20 7 1)"/></g>
+<ellipse cx="-8" cy="-11" rx="4" ry="2" transform="rotate(-25 -8 -11)" fill="#fff" opacity="0.4"/>
+</g>
+</svg>

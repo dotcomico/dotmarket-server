@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<ellipse cx="64" cy="112" rx="46" ry="6" fill="#000" opacity="0.08"/>
+<g transform="translate(40 52) rotate(-10)">
+<path d="M-7 0L-9 26C-9 30 9 30 9 26L7 0Z" fill="#8BD16B"/>
+<path d="M2 0H7L9 26C9 29 5 30 2 30Z" fill="#6DB552"/>
+<circle cx="-15" cy="-2" r="11" fill="#2F8F46"/>
+<circle cx="15" cy="-2" r="11" fill="#2F8F46"/>
+<circle cx="0" cy="2" r="12" fill="#2F8F46"/>
+<circle cx="-9" cy="-13" r="12" fill="#5DB75B"/>
+<circle cx="9" cy="-13" r="12" fill="#4FA94D"/>
+<circle cx="0" cy="-19" r="10" fill="#5DB75B"/>
+<circle cx="-8" cy="-19" r="3.5" fill="#fff" opacity="0.4"/>
+<circle cx="-15" cy="-8" r="2" fill="#fff" opacity="0.4"/>
+</g>
+<g transform="translate(90 50) rotate(28)">
+<path d="M-2 -18C-10 -26 -12 -34 -8 -38C-2 -32 0 -26 -2 -18Z" fill="#5DB75B"/>
+<path d="M0 -18C0 -28 4 -36 8 -38C10 -30 6 -24 0 -18Z" fill="#2F8F46"/>
+<path d="M2 -18C8 -26 14 -28 18 -26C14 -20 8 -18 2 -18Z" fill="#8BD16B"/>
+<path d="M-11 -16C-6 -21 6 -21 11 -16C12 -12 11 -6 9 0L2 28C1 31 -1 31 -2 28L-9 0C-11 -6 -12 -12 -11 -16Z" fill="#F59A23"/>
+<path d="M4 -20C8 -19 11 -17 11 -15C12 -11 11 -6 9 0L2 28C1 31 0 31 0 30Z" fill="#DB7F12"/>
+<path d="M-9 -4L-4 -4M-7 8L-3 8M3 -10L8 -10M2 16L5 16" stroke="#C46A0E" stroke-width="2" fill="none" stroke-linecap="round"/>
+<ellipse cx="-5" cy="-9" rx="2.5" ry="7" fill="#fff" opacity="0.4"/>
+</g>
+<g transform="translate(88 84)">
+<path d="M0 -12C-8 -20 -24 -18 -24 0C-24 16 -12 26 -4 24C-2 23 2 23 4 24C12 26 24 16 24 0C24 -18 8 -20 0 -12Z" fill="#E8453C"/>
+<path d="M10 -17C19 -16 24 -9 24 0C24 16 12 26 4 24C14 15 17 -2 10 -17Z" fill="#C7332B"/>
+<ellipse cx="-13" cy="-3" rx="4" ry="8" transform="rotate(18 -13 -3)" fill="#fff" opacity="0.4"/>
+<path d="M0 -12Q0 -20 4 -26" stroke="#7A4A2A" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M3 -20C6 -29 15 -30 19 -27C15 -20 8 -18 3 -20Z" fill="#5DB75B"/>
+</g>
+<g transform="translate(46 92) rotate(-4) scale(0.95)">
+<path d="M-21 -17L-24 -25L-18 -26L-17 -17Z" fill="#8A6A2F"/>
+<path d="M-28 -14C-22 10 8 22 28 8C31 6 31 1 27 1C10 10 -10 4 -20 -16C-22 -20 -29 -19 -28 -14Z" fill="#F7C948"/>
+<path d="M-26 -6C-16 12 10 18 28 6C30 5 31 2 29 1C14 14 -10 10 -26 -6Z" fill="#E0A92E"/>
+<path d="M-21 -11C-15 -2 -7 3 3 5" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.45"/>
+<circle cx="29" cy="4" r="2" fill="#5A4220"/>
+</g>
+</svg>
