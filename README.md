@@ -159,7 +159,7 @@ backend/
 │   ├── services/       # Business logic
 │   ├── utils/          # Shared helpers and error handling
 │   └── main.py         # Entry point
-├── public/uploads/     # Product images
+├── public/uploads/     # Product images; categories/<slug>.svg = seeded category icons
 ├── seed_database.py    # Creates the test data
 └── requirements.txt
 ```

@@ -1360,6 +1360,9 @@ def seed_categories():
             icon=cat_data["icon"],
             parentId=cat_data["parent"]
         )
+        # Illustrated icon per category, served from public/uploads/categories/.
+        # The emoji `icon` stays as the frontend fallback when the image is missing.
+        category.image = f"/uploads/categories/{category.slug}.svg"
         db.session.add(category)
         db.session.flush()
         category_map[i] = category
