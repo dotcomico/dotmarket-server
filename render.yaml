@@ -32,7 +32,7 @@ services:
     region: frankfurt
     repo: https://github.com/dotcomico/dotmarket-mcp-server
     branch: deploy/live-demo
-    dockerCommand: sh -c 'export BACKEND_API_URL="https://${BACKEND_HOST}.onrender.com" && exec python -m src.server'
+    dockerCommand: sh render-start.sh
     envVars:
       - key: PORT
         value: "8000"
@@ -58,7 +58,7 @@ services:
     repo: https://github.com/dotcomico/dotmarket-ai-server
     branch: deploy/live-demo
     healthCheckPath: /docs
-    dockerCommand: sh -c 'export MCP_SERVER_URL="https://${MCP_HOST_NAME}.onrender.com/mcp" && exec uvicorn src.api:app --host 0.0.0.0 --port 8100'
+    dockerCommand: sh render-start.sh
     envVars:
       - key: PORT
         value: "8100"
