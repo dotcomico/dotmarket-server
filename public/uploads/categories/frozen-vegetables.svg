@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<ellipse cx="64" cy="112" rx="44" ry="6" fill="#000" opacity="0.08"/>
+<g transform="translate(52 60) rotate(-6) scale(1.05)">
+<path d="M-24 -37 L-21.0 -44 L-18.0 -37 L-15.0 -44 L-12.0 -37 L-9.0 -44 L-6.0 -37 L-3.0 -44 L0.0 -37 L3.0 -44 L6.0 -37 L9.0 -44 L12.0 -37 L15.0 -44 L18.0 -37 L21.0 -44 L24.0 -37Z" fill="#6FB4E6"/>
+<path d="M-28 39 L-24.9 46 L-21.8 39 L-18.7 46 L-15.6 39 L-12.4 46 L-9.3 39 L-6.2 46 L-3.1 39 L0.0 46 L3.1 39 L6.2 46 L9.3 39 L12.4 46 L15.6 39 L18.7 46 L21.8 39 L24.9 46 L28.0 39Z" fill="#6FB4E6"/>
+<path d="M-24 -38 Q0 -33 24 -38 L28 40 Q0 45 -28 40 Z" fill="#9BD3F5"/>
+<path d="M4 -35 Q16 -35 24 -38 L28 40 Q18 43 4 44 Z" fill="#6FB4E6"/>
+<rect x="-24" y="-28" width="49" height="9" fill="#3C8DDE"/>
+<ellipse cx="0" cy="8" rx="18" ry="16" fill="#E6F4FD"/>
+<circle cx="-6" cy="6" r="4.5" fill="#5DB75B"/>
+<circle cx="2" cy="2" r="4.5" fill="#5DB75B"/>
+<circle cx="-1" cy="14" r="4.5" fill="#5DB75B"/>
+<circle cx="8" cy="11" r="4.5" fill="#5DB75B"/>
+<circle cx="-9" cy="15" r="4.5" fill="#5DB75B"/>
+<rect x="5" y="9" width="7" height="7" rx="1.5" fill="#F59A23" transform="rotate(20 8 12)"/>
+<rect x="-12" y="0" width="7" height="7" rx="1.5" fill="#F59A23" transform="rotate(-15 -8 3)"/>
+<rect x="-20" y="-16" width="5" height="50" rx="2.5" fill="#fff" opacity="0.4"/>
+</g>
+<g transform="translate(94 88) rotate(10)">
+<path d="M-5 0 L5 0 L7 22 Q0 25 -7 22Z" fill="#8BD16B"/>
+<path d="M1 0 L5 0 L7 22 Q4 24 1 24Z" fill="#6DB64F"/>
+<circle cx="-11" cy="-4" r="10" fill="#2F8F46"/>
+<circle cx="11" cy="-4" r="10" fill="#26773A"/>
+<circle cx="0" cy="-12" r="12" fill="#2F8F46"/>
+<circle cx="6" cy="-6" r="8" fill="#26773A"/>
+<circle cx="-5" cy="-16" r="4" fill="#fff" opacity="0.3"/>
+<circle cx="-13" cy="-7" r="3" fill="#fff" opacity="0.3"/>
+</g>
+<g transform="translate(76 106)">
+<circle r="5" fill="#5DB75B"/>
+<circle cx="-1.5" cy="-1.5" r="1.8" fill="#fff" opacity="0.5"/>
+</g>
+<g transform="translate(86 108)">
+<circle r="5" fill="#5DB75B"/>
+<circle cx="-1.5" cy="-1.5" r="1.8" fill="#fff" opacity="0.5"/>
+</g>
+<g transform="translate(98 28) scale(1.1)">
+<g transform="rotate(0)"><path d="M0 -11 V11 M-4 -9 L0 -5 L4 -9 M-4 9 L0 5 L4 9" stroke="#3C8DDE" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="rotate(60)"><path d="M0 -11 V11 M-4 -9 L0 -5 L4 -9 M-4 9 L0 5 L4 9" stroke="#3C8DDE" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="rotate(120)"><path d="M0 -11 V11 M-4 -9 L0 -5 L4 -9 M-4 9 L0 5 L4 9" stroke="#3C8DDE" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>
