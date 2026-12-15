@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<ellipse cx="64" cy="112" rx="44" ry="6" fill="#000" opacity="0.08"/>
+<g transform="translate(36 58) rotate(-6)">
+<rect x="-7" y="-48" width="14" height="9" rx="2.5" fill="#3C8DDE"/>
+<rect x="0" y="-48" width="7" height="9" rx="2" fill="#2C6FB5"/>
+<path d="M-7 -40 H7 L17 -24 V36 Q17 46 7 46 H-7 Q-17 46 -17 36 V-24Z" fill="#9BD3F5"/>
+<path d="M2 -40 H7 L17 -24 V36 Q17 46 7 46 H2Z" fill="#78BDEB"/>
+<rect x="-17" y="-2" width="34" height="20" fill="#3C8DDE"/>
+<rect x="2" y="-2" width="15" height="20" fill="#2C6FB5"/>
+<path d="M-17 26 H17 M-17 34 H17" stroke="#78BDEB" stroke-width="2.5"/>
+<rect x="-12" y="-24" width="5" height="20" rx="2.5" fill="#fff" opacity="0.55"/>
+<rect x="-12" y="22" width="5" height="16" rx="2.5" fill="#fff" opacity="0.55"/>
+</g>
+<g transform="translate(92 60) rotate(6) scale(0.95)">
+<path d="M8 -14 L20 -20 L20 38 L8 44Z" fill="#D9801A"/>
+<path d="M8 -14 L-7 -32 L5 -38 L20 -20Z" fill="#E08C1E"/>
+<rect x="-22" y="-14" width="30" height="58" fill="#F59A23"/>
+<path d="M-22 -14 L-7 -33 L8 -14Z" fill="#F7B04A"/>
+<circle cx="-7" cy="14" r="10" fill="#F7C948"/>
+<circle cx="-7" cy="14" r="6" fill="#F59A23"/>
+<path d="M-7 4 Q-3 -3 4 -2 Q0 4 -7 4Z" fill="#5DB75B"/>
+<rect x="-22" y="32" width="30" height="5" fill="#E08C1E"/>
+<rect x="-19" y="-10" width="4" height="36" rx="2.0" fill="#fff" opacity="0.4"/>
+</g>
+<g transform="translate(62 84) scale(0.85)">
+<rect x="-18" y="-30" width="36" height="60" rx="7" fill="#E8453C"/>
+<rect x="4" y="-30" width="14" height="60" rx="7" fill="#C7362E"/>
+<rect x="4" y="-30" width="7" height="60" fill="#C7362E"/>
+<path d="M-18 -4 Q-6 -12 6 -4 T18 -4 V6 Q6 -2 -6 6 T-18 6Z" fill="#F7C948"/>
+<rect x="-16" y="-35" width="32" height="9" rx="4" fill="#C9D0D8"/>
+<rect x="-10" y="-33" width="12" height="4" rx="2" fill="#9AA3AD"/>
+<rect x="-16" y="26" width="32" height="7" rx="3.5" fill="#AEB6C0"/>
+<rect x="-14" y="-26" width="5" height="48" rx="2.5" fill="#fff" opacity="0.4"/>
+</g>
+</svg>

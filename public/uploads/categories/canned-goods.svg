@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<ellipse cx="64" cy="112" rx="46" ry="6" fill="#000" opacity="0.08"/>
+<g transform="translate(64 50) scale(1.05)">
+<path d="M-16 -20V20A16 5 0 0 0 16 20V-20Z" fill="#C3CAD2"/>
+<path d="M-16 -13V13A16 5 0 0 0 16 13V-13A16 5 0 0 1 -16 -13Z" fill="#5DB75B"/>
+<path d="M7 -8.5V17.3A16 5 0 0 0 16 13V-13A16 5 0 0 1 7 -8.5Z" fill="#2F8F46"/>
+<g fill="#FFF3DC"><circle cx="-5" cy="0" r="2.8"/><circle cx="1" cy="-2" r="2.8"/><circle cx="1" cy="4" r="2.8"/></g>
+<path d="M8 -20V24.4A16 5 0 0 0 16 20V-20Z" fill="#000" opacity="0.12"/>
+<ellipse cy="-20" rx="16" ry="5" fill="#E4E8EC"/>
+<ellipse cy="-20" rx="12.5" ry="3.5" fill="#B5BDC6"/>
+<rect x="-12" y="-11" width="3" height="24" rx="1.5" fill="#fff" opacity="0.5"/>
+</g>
+<g transform="translate(42 82) scale(1.15)">
+<path d="M-16 -20V20A16 5 0 0 0 16 20V-20Z" fill="#C3CAD2"/>
+<path d="M-16 -13V13A16 5 0 0 0 16 13V-13A16 5 0 0 1 -16 -13Z" fill="#E8453C"/>
+<path d="M7 -8.5V17.3A16 5 0 0 0 16 13V-13A16 5 0 0 1 7 -8.5Z" fill="#C7332B"/>
+<circle cx="-1" cy="1" r="6" fill="#FFF3DC"/><circle cx="-1" cy="1.5" r="4" fill="#E8453C"/><path d="M-3 -3.5H1L-1 -1.5Z" fill="#2F8F46"/>
+<path d="M8 -20V24.4A16 5 0 0 0 16 20V-20Z" fill="#000" opacity="0.12"/>
+<ellipse cy="-20" rx="16" ry="5" fill="#E4E8EC"/>
+<ellipse cy="-20" rx="12.5" ry="3.5" fill="#B5BDC6"/>
+<rect x="-12" y="-11" width="3" height="24" rx="1.5" fill="#fff" opacity="0.5"/>
+</g>
+<g transform="translate(86 82) scale(1.15)">
+<path d="M-16 -20V20A16 5 0 0 0 16 20V-20Z" fill="#C3CAD2"/>
+<path d="M-16 -13V13A16 5 0 0 0 16 13V-13A16 5 0 0 1 -16 -13Z" fill="#3C8DDE"/>
+<path d="M7 -8.5V17.3A16 5 0 0 0 16 13V-13A16 5 0 0 1 7 -8.5Z" fill="#2C6FB5"/>
+<ellipse cx="-1" cy="1" rx="4" ry="7" fill="#F7C948"/><path d="M-1 8C-6 6 -8 0 -7 -4C-4 0 -3 4 -1 8Z" fill="#5DB75B"/>
+<path d="M8 -20V24.4A16 5 0 0 0 16 20V-20Z" fill="#000" opacity="0.12"/>
+<ellipse cy="-20" rx="16" ry="5" fill="#E4E8EC"/>
+<ellipse cy="-20" rx="12.5" ry="3.5" fill="#B5BDC6"/>
+<rect x="-12" y="-11" width="3" height="24" rx="1.5" fill="#fff" opacity="0.5"/>
+</g>
+</svg>

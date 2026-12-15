@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<ellipse cx="64" cy="112" rx="44" ry="6" fill="#000" opacity="0.08"/>
+<g transform="translate(50 62) rotate(-6) scale(1.15)">
+<path d="M2 -18 H10 L8 2 Q6 4 3 2Z" fill="#2C6FB5"/>
+<rect x="-8" y="-18" width="16" height="12" fill="#C9D0D8"/>
+<path d="M-12 -40 H16 Q22 -40 22 -34 V-26 H30 V-20 H-8 Q-14 -20 -14 -26 V-38Z" fill="#3C8DDE"/>
+<path d="M-14 -26 H30 V-20 H-8 Q-14 -20 -14 -26Z" fill="#2C6FB5"/>
+<path d="M-10 -8 H10 Q18 -2 18 8 V38 Q18 46 10 46 H-10 Q-18 46 -18 38 V8 Q-18 -2 -10 -8Z" fill="#8E5BC9"/>
+<path d="M4 -8 H10 Q18 -2 18 8 V38 Q18 46 10 46 H4Z" fill="#7445A8"/>
+<rect x="-14" y="12" width="28" height="18" rx="4" fill="#FFF3DC"/>
+<rect x="5" y="12" width="9" height="18" rx="3" fill="#EBD5AE"/>
+<path d="M-6 21 L-2 25 L6 16" stroke="#5DB75B" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-14" y="-2" width="4" height="12" rx="2.0" fill="#fff" opacity="0.45"/>
+<rect x="-10" y="-37" width="14" height="3" rx="1.5" fill="#fff" opacity="0.4"/>
+</g>
+<g transform="translate(94 30) scale(1.2)">
+<circle cx="0" cy="0" r="3" fill="#9BD3F5" opacity="0.85"/>
+<circle cx="-1.0" cy="-1.0" r="1.0" fill="#fff" opacity="0.8"/>
+<circle cx="8" cy="-5" r="2.4" fill="#9BD3F5" opacity="0.85"/>
+<circle cx="7.2" cy="-5.8" r="0.8" fill="#fff" opacity="0.8"/>
+<circle cx="8" cy="6" r="2.4" fill="#9BD3F5" opacity="0.85"/>
+<circle cx="7.2" cy="5.2" r="0.8" fill="#fff" opacity="0.8"/>
+<circle cx="15" cy="0" r="2" fill="#9BD3F5" opacity="0.85"/>
+<circle cx="14.3" cy="-0.7" r="0.7" fill="#fff" opacity="0.8"/>
+<circle cx="15" cy="-10" r="1.6" fill="#9BD3F5" opacity="0.85"/>
+<circle cx="14.4" cy="-10.6" r="0.6" fill="#fff" opacity="0.8"/>
+<circle cx="15" cy="10" r="1.6" fill="#9BD3F5" opacity="0.85"/>
+<circle cx="14.4" cy="9.4" r="0.6" fill="#fff" opacity="0.8"/>
+</g>
+<g transform="translate(92 98)">
+<path d="M-24 -10 Q-26 -16 -18 -16 H20 Q26 -16 24 -8 L22 12 Q21 16 16 16 H-18 Q-24 16 -24 10Z" fill="#F7C948"/>
+<path d="M-24 0 Q0 -6 24 -4 L22 12 Q21 16 16 16 H-18 Q-24 16 -24 10Z" fill="#E0A83A"/>
+<path d="M-24 0 Q0 -6 24 -4" stroke="#fff" stroke-width="2.5" fill="none" opacity="0.4" stroke-linecap="round"/>
+<rect x="-18" y="-13" width="20" height="3" rx="1.5" fill="#fff" opacity="0.45"/>
+</g>
+</svg>
