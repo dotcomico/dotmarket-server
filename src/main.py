@@ -26,7 +26,8 @@ def create_app():
     app = Flask(__name__, static_folder='../public')
     app.url_map.strict_slashes = False
     PORT = int(os.getenv('PORT', 3000))
-    CORS(app, resources={r"/api/*": {"origins": "*"}}, supports_credentials=True)
+    cors_origins = [o.strip() for o in os.getenv('CORS_ORIGINS', '').split(',') if o.strip()] or "*"
+    CORS(app, resources={r"/api/*": {"origins": cors_origins}}, supports_credentials=True)
     connectDB(app)
    
     app.config['JWT_SECRET_KEY'] = os.getenv('JWT_SECRET')

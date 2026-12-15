@@ -1,0 +1,101 @@
+# Render Blueprint for the DotMarket live demo (all free tier).
+# Free web services can't talk over Render's private network, so services
+# reach each other through their public URLs, built from each service's
+# hostname (fromService host) + ".onrender.com".
+services:
+  # Flask API + seeded SQLite (seeded at Docker build; resets on every
+  # deploy/restart/spin-down - Render's free disk is ephemeral).
+  - type: web
+    name: dotmarket-api
+    runtime: docker
+    plan: free
+    region: frankfurt
+    repo: https://github.com/dotcomico/dotmarket-server
+    branch: deploy/live-demo
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: "3000"
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      # Frontend origin(s), comma-separated. Set after the static site exists.
+      - key: CORS_ORIGINS
+        sync: false
+
+  # MCP server: read-only catalog tools over the backend API.
+  - type: web
+    name: dotmarket-mcp
+    runtime: docker
+    plan: free
+    region: frankfurt
+    repo: https://github.com/dotcomico/dotmarket-mcp-server
+    branch: deploy/live-demo
+    dockerCommand: sh render-start.sh
+    envVars:
+      - key: PORT
+        value: "8000"
+      - key: MCP_HOST
+        value: 0.0.0.0
+      - key: MCP_PORT
+        value: "8000"
+      - key: BACKEND_TIMEOUT
+        value: "60"
+      - key: BACKEND_HOST
+        fromService:
+          type: web
+          name: dotmarket-api
+          property: host
+
+  # AI chat server. OPENAI_API_KEY stays empty -> chat replies that the
+  # assistant is off in this demo. Set the key in the Render dashboard to enable.
+  - type: web
+    name: dotmarket-ai
+    runtime: docker
+    plan: free
+    region: frankfurt
+    repo: https://github.com/dotcomico/dotmarket-ai-server
+    branch: deploy/live-demo
+    healthCheckPath: /docs
+    dockerCommand: sh render-start.sh
+    envVars:
+      - key: PORT
+        value: "8100"
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: AI_RATE_LIMIT_PER_MINUTE
+        value: "10"
+      - key: CHAT_TRACE_ENABLED
+        value: "false"
+      - key: CORS_ORIGINS
+        sync: false
+      - key: MCP_HOST_NAME
+        fromService:
+          type: web
+          name: dotmarket-mcp
+          property: host
+
+  # React storefront as a static site (SPA).
+  - type: web
+    name: dotmarket-web
+    runtime: static
+    repo: https://github.com/dotcomico/dotmarket-client
+    branch: deploy/live-demo
+    buildCommand: export VITE_BACKEND_URL="https://${BACKEND_HOST}.onrender.com" VITE_AI_URL="https://${AI_HOST}.onrender.com" && npm ci && npm run build
+    staticPublishPath: ./dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: BACKEND_HOST
+        fromService:
+          type: web
+          name: dotmarket-api
+          property: host
+      - key: AI_HOST
+        fromService:
+          type: web
+          name: dotmarket-ai
+          property: host
