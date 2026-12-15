@@ -11,7 +11,7 @@ services:
     plan: free
     region: frankfurt
     repo: https://github.com/dotcomico/dotmarket-server
-    branch: deploy/live-demo
+    branch: master
     healthCheckPath: /
     envVars:
       - key: PORT
@@ -31,7 +31,7 @@ services:
     plan: free
     region: frankfurt
     repo: https://github.com/dotcomico/dotmarket-mcp-server
-    branch: deploy/live-demo
+    branch: main
     dockerCommand: sh render-start.sh
     envVars:
       - key: PORT
@@ -56,7 +56,7 @@ services:
     plan: free
     region: frankfurt
     repo: https://github.com/dotcomico/dotmarket-ai-server
-    branch: deploy/live-demo
+    branch: main
     healthCheckPath: /docs
     dockerCommand: sh render-start.sh
     envVars:
@@ -81,7 +81,7 @@ services:
     name: dotmarket-web
     runtime: static
     repo: https://github.com/dotcomico/dotmarket-client
-    branch: deploy/live-demo
+    branch: main
     buildCommand: export VITE_BACKEND_URL="https://${BACKEND_HOST}.onrender.com" VITE_AI_URL="https://${AI_HOST}.onrender.com" && npm ci && npm run build
     staticPublishPath: ./dist
     routes:
