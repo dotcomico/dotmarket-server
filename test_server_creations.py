@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
 
+seed the database first (required, resets existing data): python seed_database.py
 run server from backend root level:
 python -m src.main
 run this test server: 
@@ -133,20 +134,17 @@ def make_request(
 # ============================================================
 # TEST: User Registration
 # ============================================================
-def test_register_admin():
-    """Register an admin user for testing protected routes."""
-    log_test_header("Register Admin User")
+def test_login_admin():
+    """Log in as the seeded admin (see seed_database.py) for testing protected routes."""
+    log_test_header("Login Admin User")
     
-    timestamp = datetime.now().strftime("%Y%m%d%H%M%S")
     data = {
-        "username": f"test_admin_{timestamp}",
-        "email": f"admin_{timestamp}@test.com",
-        "password": "Admin123!@#",
-        "role": "admin"  # May require existing admin or be ignored
+        "email": "admin@test.com",
+        "password": "Test123!"
     }
     
-    log_info(f"Registering: {data['email']}")
-    result = make_request("POST", "/auth/register", data)
+    log_info(f"Logging in: {data['email']}")
+    result = make_request("POST", "/auth/login", data)
     
     print(f"Status: {result['status']}")
     print(f"Response: {json.dumps(result['body'], indent=2)}")
@@ -154,11 +152,11 @@ def test_register_admin():
     if result["ok"]:
         ctx.admin_token = result["body"].get("token")
         ctx.admin_user = result["body"].get("user")
-        log_success(f"Admin registered successfully!")
+        log_success(f"Admin logged in successfully!")
         log_info(f"Token: {ctx.admin_token[:50]}..." if ctx.admin_token else "No token")
         return True
     else:
-        log_error(f"Admin registration failed")
+        log_error(f"Admin login failed")
         return False
 
 def test_register_customer():
@@ -325,8 +323,8 @@ def test_create_category():
     log_test_header("Create Category")
     
     if not ctx.admin_token:
-        log_warning("No admin token - trying to register admin first")
-        if not test_register_admin():
+        log_warning("No admin token - trying to log in as admin first")
+        if not test_login_admin():
             log_error("Could not get admin token")
             return False
     
@@ -671,7 +669,7 @@ def run_all_tests():
     print("SECTION 1: AUTHENTICATION")
     print(f"{'='*60}{Colors.RESET}")
     
-    results["Register Admin"] = test_register_admin()
+    results["Login Admin"] = test_login_admin()
     results["Register Customer"] = test_register_customer()
     results["Register Validation"] = test_register_validation()
     results["Login"] = test_login()
